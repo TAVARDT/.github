@@ -54,7 +54,9 @@ Technical repositories, compliance frameworks, localized open-source toolkits, a
 ### 2. Core Strategic Practices
 
 * **Corporate Cybersecurity & Cyber Defense**: Active deception architectures, CIS benchmark baselines, ransomware mitigation, offensive security assessments, incident response, and regulatory compliance (LGPD, GDPR, NIST, ACSC Essential Eight, PIPEDA, ENS, LFPDPPP).
+* **Cloudflare Edge Architecture & Zero Trust**: Complete edge security, zero-downtime BIND-parity DNS & WAF migration with OWASP rules, Tiered Cache and R2 Cache Reserve (sub-150ms TTFB), Zero Trust Access with encrypted cloudflared tunnels, V8 Isolate Workers edge computing, 100% first-party Server-Side GTM, and L7 HTTP Flood DDoS mitigation.
 * **High-Performance Web Design**: Edge-rendered Next.js architectures, sub-second TTFB, 100/100 Core Web Vitals benchmarks, accessible design systems, and responsive interfaces.
+* **Corporate WordPress Engineering & Security**: High-availability production architecture, security hardening with origin IP masking and XML-RPC termination, clean PHP 8.3+ custom Gutenberg development (95+ Core Web Vitals), zero-downtime NVMe Cloud VPS migration with Redis, LiteSpeed/QUIC speed optimization, isolated staging maintenance, and forensic malware recovery.
 * **Elite Branding**: Strategic visual identity systems, corporate positioning, brand narrative architecture, and premium asset libraries that establish market authority.
 * **Digital Marketing & Semantic SEO**: Search engine optimization, structured JSON-LD schemas, content architecture, and Generative Engine Optimization (GEO) for AI recommendation visibility (ChatGPT, Perplexity, Gemini).
 * **Paid Media & ROI Engineering**: Advanced media buying across Google Ads, Meta Ads, and LinkedIn Ads powered by statistical attribution modeling and conversion tracking.
@@ -91,13 +93,13 @@ This global organization maintains foundational engineering standards, infrastru
 
 ### 4. Technical Diagnostic Suite: tools.tavardt.com
 
-TAVARDT operates a free client-side diagnostic suite covering 21 essential web security, performance, and SEO checks across all supported languages:
+TAVARDT operates a free client-side diagnostic suite covering 20 essential web security, performance, and SEO checks across all supported languages:
 
 * **Technical SEO**: XML Sitemap Validator, Robots.txt Validator, Broken Links Checker, 301 Redirect Tracker, Hreflang Validator, Consent Mode v2 Validator.
 * **On-Page SEO**: Canonical Tag Checker, H1-H6 Hierarchy Validator, Meta Tags Inspector, Image SEO Validator.
 * **AI Readiness & Schema**: Schema Markup Validator, AI Search Readiness & GEO Auditor.
 * **Performance & Mobile**: Core Web Vitals Tester, Mobile SEO Tester, Paid Traffic ROI Calculator.
-* **Security & Perimeter**: DMARC / SPF / BIMI Verifier, HTTP Security Headers Checker, Hacked Site & SEO Spam Detector, Exposed .env Files Scanner, CMS & WordPress Vulnerability Scanner, LLM Robustness & Guardrails Evaluator.
+* **Security & Perimeter**: DMARC / SPF / BIMI Verifier, HTTP Security Headers Checker, Hacked Site & SEO Spam Detector, Exposed .env Files Scanner, CMS & WordPress Vulnerability Scanner.
 
 Access the diagnostic suite at [tools.tavardt.com](https://tools.tavardt.com/).
 
@@ -135,7 +137,9 @@ Os repositórios de código aberto, ferramentas regulatórias locais e sites est
 ### 2. Práticas Técnicas e Soluções Estratégicas
 
 * **Cibersegurança Corporativa & Resiliência**: Arquiteturas ativas de decepção (Cyber Deception), baselines de hardening CIS, resposta a incidentes, mitigação contra ransomware, testes de intrusão (Pentest) e conformidade técnica (LGPD, RGPD, NIST, ACSC, PIPEDA, ENS e LFPDPPP).
+* **Engenharia Cloudflare & Segurança de Borda**: Arquitetura completa de borda, migração DNS sem downtime, firewall WAF com regras OWASP, Tiered Cache e R2 Cache Reserve (TTFB < 150ms), Zero Trust Access com túneis criptografados, edge computing com Cloudflare Workers, GTM Server-Side first-party e escudo Anti-DDoS L7.
 * **Web Design de Alta Performance**: Aplicações com renderização em Edge via Next.js, sub-segundo de TTFB, pontuação máxima em Core Web Vitals, sistemas de design com acessibilidade e abordagem mobile-first.
+* **Engenharia WordPress Corporativa & Blindagem**: Arquitetura de produção em alta disponibilidade, hardening com ocultação de IP de origem e bloqueio de XML-RPC, desenvolvimento sob medida em PHP 8.3+ com blocos nativos Gutenberg (95+ Core Web Vitals), migração zero-downtime para Cloud VPS NVMe com Redis, otimização LiteSpeed/QUIC, manutenção mensal com staging e recuperação forense de sites hackeados.
 * **Branding de Elite**: Sistemas de identidade visual corporativa, posicionamento estratégico de mercado, arquitetura de narrativa e bibliotecas de ativos que geram percepção de valor imediata.
 * **Marketing Digital & SEO Semântico**: Estruturação semântica em Schema.org JSON-LD, arquitetura de conteúdo, autoridade de busca e otimização para motores generativos de inteligência artificial (GEO - Generative Engine Optimization).
 * **Tráfego Pago & Engenharia de ROI**: Gestão matemática de mídia de performance (Google Ads, Meta Ads, LinkedIn Ads) com modelos avançados de atribuição e funis orientados a retorno financeiro.
@@ -160,19 +164,7 @@ Esta organização central mantém repositórios corporativos de referência té
 
 ---
 
-### 4. Central de Diagnósticos Técnicos: tools.tavardt.com
-
-A TAVARDT opera uma suíte gratuita de 21 ferramentas de diagnóstico técnico para cibersegurança, performance e SEO cobrindo 11 jurisdições:
-
-* **Cibersegurança & Defesa de IA**: Avaliador de Robustez de LLM & Testador de Guardrails, Verificador DMARC & SPF, Análise de Cabeçalhos HTTP, Detector de SEO Spam e Malware, Scanner de Arquivos Expostos, Scanner de Vulnerabilidades CMS.
-* **SEO Técnico & Busca por IA**: Validador de Schema Markup, Auditor de Busca IA & GEO, Validador de Sitemap XML, Validador de Robots.txt, Verificador de Redirecionamentos 301, Verificador de Links Quebrados, Validador de Hreflang, Validador de Consent Mode v2.
-* **Performance & Mobile**: Teste de Core Web Vitals, Teste de SEO Mobile, Tag Canônica, Hierarquia H1-H6, Meta Tags, SEO de Imagens, Calculadora de ROI de Tráfego Pago.
-
-Acesse a suíte de diagnósticos em [tools.tavardt.com](https://tools.tavardt.com/).
-
----
-
-### 5. Governança e Contato
+### 4. Governança e Contato
 
 * **Portal Oficial**: [https://ag.tavardt.com](https://ag.tavardt.com)
 * **Central de Ferramentas Técnicas**: [https://tools.tavardt.com](https://tools.tavardt.com)
